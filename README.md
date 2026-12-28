@@ -7,7 +7,7 @@
 执行器脚本框里粘这一行（或直接执行仓库里的 `woodyz.lua`）：
 
 ```lua
-loadstring(game:HttpGet("https://cdn.jsdelivr.net/gh/yazibest0-alt/woodyz@v7/woodyz.lua"))()
+loadstring(game:HttpGet("https://cdn.jsdelivr.net/gh/yazibest0-alt/woodyz@v8/woodyz.lua"))()
 ```
 
 首次运行会把依赖下载到执行器工作区（Delta 是 `/sdcard/Delta/Workspace`），之后直接复用本地文件，不再重复下载。
